@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<div>>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .grandparent>p{
+            color:aqua;
+        }
+        .child>p+p{
+            color: blue;
+        }
+        .parent p{
+            color:green;
+        }
+        </style>
+</head>
+<body>
+    
+   <div class="grandparent ">
+    <p> I am p1 tag</p>
+    <div>
+        <p class="parent "> I am p2 tag </p>
+        <div class ="child">
+            <p> I am t3 tage </p>
+             <p> I am t4 tage </p>
+
+        </div>
+    </div>
+   </div>
+
+   
+</body>
+</html>
